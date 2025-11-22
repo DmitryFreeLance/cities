@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8">
+    <title>Города России</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Города России</h1>
+        <p class="subtitle">
+            Приложение для поиска городов России.
+        </p>
+
+        <form id="searchForm" class="search-form">
+            <label>
+                Поле поиска
+                <select id="field" name="field">
+                    <option value="">Все города</option>
+                    <option value="name">Название города</option>
+                    <option value="region">Регион</option>
+                    <option value="distance">Расстояние до Москвы (≤ км)</option>
+                    <option value="population">Население (≥ млн)</option>
+                </select>
+            </label>
+
+            <label>
+                Значение
+                <input id="query" name="q" type="text" placeholder="Например, Ново или 1000">
+            </label>
+
+            <button type="submit">Найти</button>
+        </form>
+
+        <div id="status" class="status"></div>
+
+        <table class="results-table">
+            <thead>
+                <tr>
+                    <th>Город</th>
+                    <th>Регион</th>
+                    <th>Расстояние до Москвы, км</th>
+                    <th>Население, млн чел.</th>
+                </tr>
+            </thead>
+            <tbody id="resultsBody">
+            </tbody>
+        </table>
+    </div>
+
+    <script src="/static/script.js"></script>
+</body>
+</html>
